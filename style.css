@@ -1,0 +1,289 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    scroll-behavior: smooth;
+}
+/* AUTH BUTTONS */
+.auth-buttons{
+    display:flex;
+    gap:15px;
+    align-items:center;
+}
+
+.login-btn{
+    padding:8px 18px;
+    border:1px solid #00f2fe;
+    border-radius:20px;
+    text-decoration:none;
+    color:#00f2fe;
+    transition:0.3s;
+}
+
+.login-btn:hover{
+    background:#00f2fe;
+    color:black;
+}
+
+.signup-btn{
+    padding:8px 18px;
+    background:#00f2fe;
+    border-radius:20px;
+    text-decoration:none;
+    color:black;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.signup-btn:hover{
+    background:#4facfe;
+}
+
+/* NAVIGATION */
+nav {
+    position: fixed;
+    width: 100%;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 60px;
+    top: 0;
+    z-index: 1000;
+}
+
+nav .logo {
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #00f2fe;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url('https://assets.rbl.ms/32246419/origin.jpg') no-repeat center/cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.65);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+}
+
+.hero p {
+    margin: 20px 0;
+    font-size: 1.3rem;
+}
+
+.btn {
+    padding: 14px 30px;
+    background: #00f2fe;
+    border-radius: 30px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #4facfe;
+}
+
+/* BOOKING SECTION */
+#booking {
+    padding: 100px 60px;
+    text-align: center;
+}
+
+.booking-form {
+    max-width: 500px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background: rgba(255,255,255,0.08);
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    text-align: center;
+}
+
+.booking-form input,
+.booking-form select {
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+}
+.slider-section {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.slider {
+    position: relative;
+    max-width: 900px;
+    margin: 40px auto;
+    height: 450px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+}
+.hero {
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: -1;
+}
+
+.booking-form button {
+    padding: 14px;
+    border-radius: 25px;
+    border: none;
+    background: #00f2fe;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.booking-form button:hover {
+    background: #4facfe;
+}
+
+/* SECTIONS */
+section {
+    padding: 100px 60px;
+    text-align: center;
+}
+
+.glass {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    margin: 60px;
+}
+
+/* CARDS */
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: rgba(255,255,255,0.1);
+    padding: 35px;
+    border-radius: 20px;
+    width: 260px;
+    transition: 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    background: #00f2fe;
+    color: black;
+}
+
+/* SEARCH */
+.search-box {
+    margin-top: 25px;
+}
+
+input {
+    padding: 12px;
+    width: 250px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+}
+
+button {
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: none;
+    background: #00f2fe;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #4facfe;
+}
+
+/* MAP */
+#map {
+    height: 400px;
+    margin-top: 40px;
+    border-radius: 20px;
+}
+
+/* FOOTER */
+footer {
+    padding: 25px;
+    background: rgba(0,0,0,0.8);
+    text-align: center;
+}
